@@ -1,0 +1,10 @@
+R11;Papel45;4056.0
+T12;chablon;5244.0
+Z26;plancha;9826.0
+P4;chablon;1522.0
+P5;mopaalgodon;1607.0
+P6;Papel45;5839.0
+P7;mopaalgodon;7956.0
+P8;solucion;7055.0
+P9;solucion;5693.0
+P10;mopaalgodon;9160.0

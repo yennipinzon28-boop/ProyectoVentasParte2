@@ -1,0 +1,8 @@
+CC;123456;Alexander;Castro
+TI;50505050;Andres;Fernández
+CC;30303030;David;Torres
+CC;40404040;Didier;López
+CC;10101010;Jefer;Fernández
+CC;20202020;Miguel;Torres
+CC;101017;Didier;Rodríguez
+CC;101018;Felipe;Pérez
